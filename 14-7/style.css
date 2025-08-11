@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+      font-family: "Roboto", sans-serif;
+
+}
+
+nav{
+    height:65px ;
+    width:100% ;
+    display: flex;
+    flex-direction: row;
+}
+
+.imagen{
+    height: 65px;
+    width:35% ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+img{
+    width: 40%;
+    height: auto;
+}
+
+.lista{
+    height: 65px;
+    width: 65%;
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    justify-content: space-around;
+}
+
+ul{
+    height: 65px;
+    width: 65%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    
+}
+
+li{
+    margin-left: 14px;
+    font-size: 12px;
+}
+
+li:hover{
+    color: salmon;
+}
+
+.colorsalmon{
+    color: salmon;
+}
+
+.Home{
+    height: 355px;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+}
+
+.presentacion{
+    height: 355px;
+    width:35% ;
+    background-color: salmon;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.presentacion h1{
+      font-family: "Dancing Script", cursive;
+    color: white;
+}    
+
+button{
+    height: 30px;
+    width: 150px;
+    color: salmon;
+    background-color: white;
+    border: none;
+    margin-top: 20px;
+}
+
+button:hover{
+    background-color: rgb(249, 231, 229);
+}
+
+
+.referencia{
+    height: 355px;
+    width: 65%;
+    background-color: slategray;
+}
+
+.referencia img{
+    width: 100%;
+    height: 100%;
+}
+
+.contenedor{
+     height: 300px;
+     width: 100%;
+}
+
+.informacion{
+    width: 45%;
+    height: 100px;
+    margin-top: 70px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.informacion h4{
+    color: salmon;
+}
+
+.informacion h1{
+    width: 100%;
+    margin-top: 15px;
+    font-size: 25px;
+}
+
+.subtexto{
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.subtexto2{
+    margin-top: 15px;
+}
+
+.videopresentacion{
+    width: 35%;
+    height: 250px;
+    background-color: beige;
+    margin-left: 495px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+}

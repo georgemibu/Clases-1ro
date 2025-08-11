@@ -1,0 +1,34 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 150px;
+    height: 150px;
+    border:1px solid black;
+}
+.contenedor{
+    width: 300px;
+    height: 300px;
+    border:1px solid black;
+    margin-left: 30px;
+}
+.fila{
+    width: 100%;
+    height: 40px;
+    border:1px solid red;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.botones{
+    width: 15%;
+    height: 80%;
+    border:1px solid green;
+    border-radius: 15px;
+    text-align: center;
+
+}
+

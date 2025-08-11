@@ -1,0 +1,9 @@
+Margin
+Padding
+
+Direcciones:
+-Top (arriba)
+-Bottom (abajo)
+-Left (izquierda)
+-Right (derecha)
+
